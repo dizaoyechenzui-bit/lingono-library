@@ -8,7 +8,9 @@
 |:---|---:|:---|:---|:---|:---|
 | [经济学人 · The Economist](./CATALOG.md#economist) | 103 | 2026-12-19 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.mobi) |
 | [纽约客 · The New Yorker](./CATALOG.md#newyorker) | 51 | 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/newyorker/2026/TheNewYorker-2026-12-28.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/newyorker/2026/TheNewYorker-2026-12-28-reflow.pdf) | — |
-| [大西洋月刊 · The Atlantic](./CATALOG.md#atlantic) | 4 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01-reflow.pdf) | — |
+| [大西洋月刊 · The Atlantic](./CATALOG.md#atlantic) | 12 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01-reflow.pdf) | — |
+| [连线 · WIRED](./CATALOG.md#wired) | 12 | 2026-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-12-02.epub) | — | — |
+| [时代周刊 · TIME](./CATALOG.md#time) | 1 | 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28.epub) | — | — |
 
 EPUB 可调整字号，PDF 适合查看版面，MOBI 供兼容设备阅读。合刊按起始月收录。
 

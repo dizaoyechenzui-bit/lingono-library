@@ -189,7 +189,48 @@
 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01-reflow.pdf) | — |
 | 2026-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-12-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-12-01-reflow.pdf) | — |
 | 2026-11 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-11-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-11-01-reflow.pdf) | — |
-| 2026-09 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-09-02.epub) | — | — |
+| 2026-09 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-09-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-09-02.pdf) | — |
+| 2026-08 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-08-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-08-02.pdf) | — |
+| 2026-07 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-07-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-07-02.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-07-02.mobi) |
+| 2026-06 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-06-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-06-02.pdf) | — |
+| 2026-05 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-05-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-05-02.pdf) | — |
+| 2026-04 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-04-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-04-02.pdf) | — |
+| 2026-03 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-03-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-03-02.pdf) | — |
+| 2026-02 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-02-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-02-02.pdf) | — |
+| 2026-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-01-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-01-02.pdf) | — |
+
+[回到目录顶部](#全部刊期)
+
+<a id="wired"></a>
+
+## 连线 · WIRED
+
+早期按月汇编的文章可能跨期重复。
+
+| 刊期 | EPUB | PDF | MOBI |
+|:---|:---|:---|:---|
+| 2026-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-12-02.epub) | — | — |
+| 2026-11 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-11-02.epub) | — | — |
+| 2026-10 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-10-02.epub) | — | — |
+| 2026-09 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-09-02.epub) | — | — |
+| 2026-08 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-08-02.epub) | — | — |
+| 2026-07 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-07-02.epub) | — | — |
+| 2026-06 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-06-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-06-02.pdf) | — |
+| 2026-05 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-05-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-05-02.pdf) | — |
+| 2026-04 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-04-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-04-02.pdf) | — |
+| 2026-03 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-03-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-03-02.pdf) | — |
+| 2026-02 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-02-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-02-02.pdf) | — |
+| 2026-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-01-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/wired/2026/WIRED-2026-01-02.pdf) | — |
+
+[回到目录顶部](#全部刊期)
+
+<a id="time"></a>
+
+## 时代周刊 · TIME
+
+| 刊期 | EPUB | PDF | MOBI |
+|:---|:---|:---|:---|
+| 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28.epub) | — | — |
 
 [回到目录顶部](#全部刊期)
 
