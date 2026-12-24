@@ -6,7 +6,7 @@
 
 | 刊物 | 期数 | 最近收录 | EPUB | PDF | MOBI |
 |:---|---:|:---|:---|:---|:---|
-| [经济学人 · The Economist](./CATALOG.md#economist) | 44 | 2026-12-19 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.mobi) |
+| [经济学人 · The Economist](./CATALOG.md#economist) | 84 | 2026-12-19 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.mobi) |
 
 EPUB 可调整字号，PDF 适合查看版面，MOBI 供兼容设备阅读。合刊按起始月收录。
 
