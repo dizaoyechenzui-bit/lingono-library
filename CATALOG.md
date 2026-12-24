@@ -230,7 +230,17 @@
 
 | 刊期 | EPUB | PDF | MOBI |
 |:---|:---|:---|:---|
-| 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28.epub) | — | — |
+| 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28-reflow.pdf) | — |
+
+[回到目录顶部](#全部刊期)
+
+<a id="sciam"></a>
+
+## 科学美国人 · Scientific American
+
+| 刊期 | EPUB | PDF | MOBI |
+|:---|:---|:---|:---|
+| 2026-12 / 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/sciam/2026/ScientificAmerican-2026-12-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/sciam/2026/ScientificAmerican-2026-12-01-reflow.pdf) | — |
 
 [回到目录顶部](#全部刊期)
 
