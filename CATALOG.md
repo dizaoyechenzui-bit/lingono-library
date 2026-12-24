@@ -12,9 +12,9 @@
 
 | 刊期 | EPUB | PDF | MOBI |
 |:---|:---|:---|:---|
-| 2026-12-19 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.mobi) |
-| 2026-12-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12.mobi) |
-| 2026-12-05 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05.mobi) |
+| 2026-12-19 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.pdf) · [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19-print.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.mobi) |
+| 2026-12-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12.pdf) · [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12-print.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-12.mobi) |
+| 2026-12-05 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05.pdf) · [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05-print.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-05.mobi) |
 | 2026-11-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-28.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-28.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-28.mobi) |
 | 2026-11-21 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-21.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-21.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-21.mobi) |
 | 2026-11-14 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-14.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-14.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-11-14.mobi) |
@@ -189,6 +189,7 @@
 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2027/TheAtlantic-2027-01-01-reflow.pdf) | — |
 | 2026-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-12-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-12-01-reflow.pdf) | — |
 | 2026-11 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-11-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-11-01-reflow.pdf) | — |
+| 2026-10 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-10-01.epub) | — | — |
 | 2026-09 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-09-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-09-02.pdf) | — |
 | 2026-08 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-08-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-08-02.pdf) | — |
 | 2026-07 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-07-02.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-07-02.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/atlantic/2026/TheAtlantic-2026-07-02.mobi) |
@@ -231,6 +232,16 @@
 | 刊期 | EPUB | PDF | MOBI |
 |:---|:---|:---|:---|
 | 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/time/2026/TIME-2026-12-28-reflow.pdf) | — |
+
+[回到目录顶部](#全部刊期)
+
+<a id="natgeo"></a>
+
+## 国家地理 · National Geographic
+
+| 刊期 | EPUB | PDF | MOBI |
+|:---|:---|:---|:---|
+| 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/natgeo/2027/NationalGeographic-2027-01-01.epub) | — | — |
 
 [回到目录顶部](#全部刊期)
 
