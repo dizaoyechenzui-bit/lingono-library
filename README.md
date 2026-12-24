@@ -1,0 +1,13 @@
+# Lingono · 英文外刊阅览室
+
+按刊物浏览，每栏从最新一期开始。点击格式即可下载，手机阅读可优先选择 EPUB。
+
+[浏览全部刊期](./CATALOG.md) · [在网页中打开目录](https://github.com/dizaoyechenzui-bit/lingono-library/blob/main/CATALOG.md)
+
+| 刊物 | 期数 | 最近收录 | EPUB | PDF | MOBI |
+|:---|---:|:---|:---|:---|:---|
+| [经济学人 · The Economist](./CATALOG.md#economist) | 44 | 2026-12-19 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.epub) | [PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.pdf) | [MOBI](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/books/economist/2026/TheEconomist-2026-12-19.mobi) |
+
+EPUB 可调整字号，PDF 适合查看版面，MOBI 供兼容设备阅读。合刊按起始月收录。
+
+刊物版权归各自权利人所有。
