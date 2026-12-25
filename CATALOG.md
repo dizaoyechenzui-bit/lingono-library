@@ -294,7 +294,8 @@
 | 2025-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-12-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-12-01-reflow.pdf) | — |
 | 2025-11 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-11-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-11-01-reflow.pdf) | — |
 | 2025-10 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-10-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-10-01-reflow.pdf) | — |
-| 2025-09 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-09-01.epub) | — | — |
+| 2025-09 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-09-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-09-01-reflow.pdf) | — |
+| 2025-07 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-07-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2025/ScientificAmerican-2025-07-01-reflow.pdf) | — |
 
 [回到目录顶部](#全部刊期)
 
