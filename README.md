@@ -11,7 +11,7 @@
 | [大西洋月刊 · The Atlantic](./CATALOG.md#atlantic) | 13 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/The%20Atlantic/2027/TheAtlantic-2027-01-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/The%20Atlantic/2027/TheAtlantic-2027-01-01-reflow.pdf) | — |
 | [连线 · WIRED](./CATALOG.md#wired) | 12 | 2026-12 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/WIRED/2026/WIRED-2026-12-02.epub) | — | — |
 | [时代周刊 · TIME](./CATALOG.md#time) | 16 | 2026-12-28 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/TIME/2026/TIME-2026-12-28.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/TIME/2026/TIME-2026-12-28-reflow.pdf) | — |
-| [国家地理 · National Geographic](./CATALOG.md#natgeo) | 10 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2027/NationalGeographic-2027-01-01.epub) | — | — |
+| [国家地理 · National Geographic](./CATALOG.md#natgeo) | 11 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2027/NationalGeographic-2027-01-01.epub) | — | — |
 | [科学美国人 · Scientific American](./CATALOG.md#sciam) | 16 | 2026-12 / 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2026/ScientificAmerican-2026-12-01.epub) | [重排版 PDF](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/Scientific%20American/2026/ScientificAmerican-2026-12-01-reflow.pdf) | — |
 
 EPUB 可调整字号，PDF 适合查看版面，MOBI 供兼容设备阅读。合刊按起始月收录。
