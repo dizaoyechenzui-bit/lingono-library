@@ -280,6 +280,10 @@
 | 2026-03 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-03-01-print.pdf) | — |
 | 2026-02 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-02-01-print.pdf) | — |
 | 2026-01 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-01-01-print.pdf) | — |
+| 2025-12 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2025/NationalGeographic-2025-12-01-print.pdf) | — |
+| 2025-11 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2025/NationalGeographic-2025-11-01-print.pdf) | — |
+| 2025-10 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2025/NationalGeographic-2025-10-01-print.pdf) | — |
+| 2025-09 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2025/NationalGeographic-2025-09-01-print.pdf) | — |
 
 [回到目录顶部](#全部刊期)
 
