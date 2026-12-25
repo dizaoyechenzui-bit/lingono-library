@@ -270,10 +270,14 @@
 |:---|:---|:---|:---|
 | 2027-01 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2027/NationalGeographic-2027-01-01.epub) | — | — |
 | 2026-12 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-12-01-print.pdf) | — |
+| 2026-11 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-11-01-print.pdf) | — |
 | 2026-10 | [EPUB](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-10-01.epub) | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-10-01-print.pdf) | — |
 | 2026-09 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-09-01-print.pdf) | — |
+| 2026-08 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-08-01-print.pdf) | — |
 | 2026-05 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-05-01-print.pdf) | — |
 | 2026-04 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-04-01-print.pdf) | — |
+| 2026-03 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-03-01-print.pdf) | — |
+| 2026-01 | — | [印刷版](https://raw.githubusercontent.com/dizaoyechenzui-bit/lingono-library/main/National%20Geographic/2026/NationalGeographic-2026-01-01-print.pdf) | — |
 
 [回到目录顶部](#全部刊期)
 
